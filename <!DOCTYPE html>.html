@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中華料理店「龍園」</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* 日本語のウェブフォントを読み込み、サイトの雰囲気を豊かにします */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+        /* 中華料理店らしい赤と黒のグラデーション背景 */
+        .bg-chinese-gradient {
+            background: linear-gradient(180deg, #8B0000 0%, #000000 100%);
+        }
+    </style>
+</head>
+<body class="bg-chinese-gradient text-zinc-100">
+    <!-- ヘッダーセクション: 中華料理店らしい赤と金色の配色 -->
+    <header class="bg-red-800 text-amber-300 py-6 text-center shadow-lg">
+        <div class="container mx-auto px-4">
+            h1 class="text-4xl md:text-5xl font-bold tracking-wide">龍園</h1>
+            <p class="mt-2 text-sm md:text-base text-zinc-200">本格中華で心を満たす、至福のひとときを。</p>
+        </div>
+    </header>
+    <main class="container mx-auto px-4 py-8">
+        <!-- お店の外観画像セクション -->
+        <section class="mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-amber-300">お店の外観</h2>
+            <div class="relative w-full overflow-hidden rounded-lg shadow-2xl">
+                <!-- ダミーの外観画像。実際の画像に差し替えてご使用ください -->
+                <img src="https://placehold.co/1200x600/8B0000/F0D060.png?text=お店の外観" 
+                    alt="中華料理店 龍園の外観" 
+                    class="w-full h-auto">
+                <div class="absolute bottom-0 left-0 right-0 p-4 bg-black bg-opacity-50 text-white text-center">
+                    <p class="text-lg md:text-xl">活気あふれる赤と黒のコントラストが目印。</p>
+                </div>
+            </div>
+            <p class="mt-4 text-center text-zinc-300">本場中国の雰囲気を感じさせる、落ち着いた外観が皆様をお迎えします。</p>
+        </section>
+        <!-- お店の紹介文セクション -->
+        <section class="mb-12 text-center max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-amber-300 mb-4">龍園へようこそ</h2>
+            <p class="text-lg md:text-xl leading-relaxed text-zinc-200">
+                当店「龍園」は、熟練の料理人が手間暇かけて作る本格中華料理をご提供しております。
+                秘伝のレシピで仕上げた麻婆豆腐や、新鮮な海老を使ったエビチリなど、伝統の味をご堪能ください。
+                お一人様からご家族、ご宴会まで、様々なシーンでご利用いただけます。
+            </p>
+        </section>
+        <!-- メニューセクション -->
+        <section>
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-6 text-amber-300">お品書き</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- メニューアイテム1 -->
+                <div class="bg-zinc-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-amber-300">四川麻婆豆腐</h3>
+                    <p class="mt-2 text-zinc-300">本場四川の豆板醤と花椒が織りなす、痺れる辛さがやみつきになります。</p>
+                    <div class="mt-4 text-right text-xl font-semibold text-amber-300">1,200円</div>
+                </div>
+                <!-- メニューアイテム2 -->
+                <div class="bg-zinc-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-amber-300">五目あんかけ焼きそば</h3>
+                    <p class="mt-2 text-zinc-300">海老、豚肉、野菜がたっぷりの、特製あんかけで仕上げた一品。</p>
+                    <div class="mt-4 text-right text-xl font-semibold text-amber-300">1,100円</div>
+                </div>
+                <!-- メニューアイテム3 -->
+                <div class="bg-zinc-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-amber-300">小籠包（3個）</h3>
+                    <p class="mt-2 text-zinc-300">噛むとじゅわっと肉汁が溢れ出す、熱々でジューシーな小籠包です。</p>
+                    <div class="mt-4 text-right text-xl font-semibold text-amber-300">680円</div>
+                </div>
+                <!-- メニューアイテム4 -->
+                <div class="bg-zinc-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-amber-300">エビチリ</h3>
+                    <p class="mt-2 text-zinc-300">プリプリのエビと甘辛いチリソースが絡み合う、定番の人気メニュー。</p>
+                    <div class="mt-4 text-right text-xl font-semibold text-amber-300">1,350円</div>
+                </div>
+                <!-- メニューアイテム5 -->
+                <div class="bg-zinc-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-amber-300">黒酢酢豚</h3>
+                    <p class="mt-2 text-zinc-300">濃厚な黒酢と豚肉の旨味が絶妙なバランス。ご飯が進む一品です。</p>
+                    <div class="mt-4 text-right text-xl font-semibold text-amber-300">1,300円</div>
+                </div>
+                <!-- メニューアイテム6 -->
+                <div class="bg-zinc-800 p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <h3 class="text-2xl font-bold text-amber-300">杏仁豆腐</h3>
+                    <p class="mt-2 text-zinc-300">食後の口直しにぴったり。なめらかで優しい甘さの自家製デザートです。</p>
+                    <div class="mt-4 text-right text-xl font-semibold text-amber-300">450円</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- フッターセクション -->
+    <footer class="text-center py-6 mt-12 bg-black bg-opacity-50">
+        <p class="text-sm text-zinc-400">&copy; 2023 龍園 All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

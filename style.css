@@ -1,0 +1,138 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap');
+
+/* 全体のスタイル設定 */
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background-color: #0d0d0d; /* 背景色を暗めの黒に設定 */
+    color: #f5f5dc; /* 文字色を少し黄みがかった白に設定 */
+    line-height: 1.6;
+}
+
+/* コンテナの共通スタイル */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ヘッダーセクション */
+.header {
+    background-color: #a52a2a; /* 赤茶色 */
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    border-bottom: 5px solid #ffcc00; /* 金色のボーダー */
+}
+
+.header-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ffcc00; /* 金色 */
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.header-slogan {
+    font-size: 1.2rem;
+    color: #ffd700; /* 少し明るい金色 */
+    margin-top: 0.5rem;
+}
+
+/* セクションの共通スタイル */
+.section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffcc00;
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 3px;
+    background-color: #ffcc00;
+    margin: 0.5rem auto 0;
+}
+
+/* 外観画像セクション */
+.image-section {
+    padding: 2rem 0;
+}
+
+.image-container {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+/* メニューセクション */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.menu-item {
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.7);
+}
+
+.menu-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ffcc00;
+    margin-bottom: 0.5rem;
+}
+
+.menu-description {
+    font-size: 1rem;
+    color: #ccc;
+}
+
+.menu-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin-top: 1rem;
+    text-align: right;
+}
+
+/* フッターセクション */
+.footer {
+    background-color: #000;
+    color: #666;
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 3px solid #ffcc00;
+    margin-top: 4rem;
+}
